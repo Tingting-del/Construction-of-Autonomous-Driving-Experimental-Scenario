@@ -1,0 +1,95 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8a7a4be4df0f7d4496c2a60d7b80886, type: 3}
+  m_Name: TORConfig_legacy
+  m_EditorClassIdentifier: 
+  conditions:
+  - name: "\u57FA\u7EBF"
+    flash: 0
+    road: 0
+    tactile: 0
+    sound: 0
+  - name: "\u95EA\u70C1"
+    flash: 1
+    road: 0
+    tactile: 0
+    sound: 0
+  - name: "\u8DEF\u51B5"
+    flash: 0
+    road: 1
+    tactile: 0
+    sound: 0
+  - name: "\u8DEF\u51B5\u95EA\u70C1"
+    flash: 1
+    road: 1
+    tactile: 0
+    sound: 0
+  - name: "\u57FA\u7EBF / \u89E6"
+    flash: 0
+    road: 0
+    tactile: 1
+    sound: 0
+  - name: "\u95EA\u70C1 / \u89E6"
+    flash: 1
+    road: 0
+    tactile: 1
+    sound: 0
+  - name: "\u8DEF\u51B5 / \u89E6"
+    flash: 0
+    road: 1
+    tactile: 1
+    sound: 0
+  - name: "\u8DEF\u51B5\u95EA\u70C1 / \u89E6"
+    flash: 1
+    road: 1
+    tactile: 1
+    sound: 0
+  - name: "\u57FA\u7EBF / \u542C"
+    flash: 0
+    road: 0
+    tactile: 0
+    sound: 1
+  - name: "\u95EA\u70C1 / \u542C"
+    flash: 1
+    road: 0
+    tactile: 0
+    sound: 1
+  - name: "\u8DEF\u51B5 / \u542C"
+    flash: 0
+    road: 1
+    tactile: 0
+    sound: 1
+  - name: "\u8DEF\u51B5\u95EA\u70C1 / \u542C"
+    flash: 1
+    road: 1
+    tactile: 0
+    sound: 1
+  - name: "\u57FA\u7EBF / \u542C+\u89E6"
+    flash: 0
+    road: 0
+    tactile: 1
+    sound: 1
+  - name: "\u95EA\u70C1 / \u542C+\u89E6"
+    flash: 1
+    road: 0
+    tactile: 1
+    sound: 1
+  - name: "\u8DEF\u51B5 / \u542C+\u89E6"
+    flash: 0
+    road: 1
+    tactile: 1
+    sound: 1
+  - name: "\u8DEF\u51B5\u95EA\u70C1 / \u542C+\u89E6"
+    flash: 1
+    road: 1
+    tactile: 1
+    sound: 1
